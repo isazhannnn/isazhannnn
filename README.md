@@ -38,7 +38,7 @@ Updated **2026-11-26 UTC** from the GitHub API. Public repositories only.
 
 | Repositories | Stars received | Forks received |
 | :--- | :--- | :--- |
-| 7 public | 7 | 0 |
+| 7 public | 6 | 0 |
 
 **Most used languages** · share of bytes across public, owned, non-fork project repositories:
 
