@@ -24,7 +24,7 @@ I enjoy getting into the details: tracing a bug, understanding a system, or turn
 
 <p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
-<img src="assets/garage-photograph.jpg" width="100%" alt="Formula 1 garage at blue hour, matching the personal cover." />
+<img src="assets/garage-redbull.jpg" width="100%" alt="Red Bull Racing Formula 1 car in a blue-hour pit garage." />
 
 ## Selected work
 
