@@ -1,60 +1,104 @@
-<a href="https://parsec.kz"><img src="assets/hero.svg" width="100%" alt="Meirzhan Isa — Cybersecurity and Software Development. Building secure systems. Exploring intelligent technologies." /></a>
+<div align="center">
+
+<img src="assets/f1-banner-3840.png" width="100%" alt="SLOVVELLY — Meirzhan Isa. Formula 1 inspired banner: cybersecurity and software development." />
+
+# Hey, I'm Meirzhan — SLOVVELLY
+
+**Cybersecurity student · Software developer · Kazakhstan**
+
+Building useful software. Learning to make it secure.
+
+<p><a href="https://parsec.kz"><img src="assets/badges/website.svg" height="30" alt="Website" /></a> <a href="https://t.me/slovvelly"><img src="assets/badges/telegram.svg" height="30" alt="Telegram" /></a> <a href="https://www.instagram.com/slovvellyy/"><img src="assets/badges/instagram.svg" height="30" alt="Instagram" /></a></p>
+
+</div>
+
+<img src="assets/racing-line.svg" width="100%" alt="" />
 
 ## About me
 
-I'm Meirzhan, a university student and software developer from Kazakhstan focused on cybersecurity. I build web applications, AI assistants and automation tools while studying how to make software safer.
+I'm a university student from Kazakhstan studying cybersecurity and building software through hands-on projects. My work spans AI assistants, web applications and automation — from voice support tools to a lunar browser game.
 
-<img src="assets/terminal.svg" width="100%" alt="University student and software developer. Focus: cybersecurity, application security, AI security and automation." />
+- **Building:** useful applications with Python, Java and JavaScript.
+- **Exploring:** application security, AI security and secure development.
+- **Outside the editor:** Formula 1.
 
-## Technical arsenal
+> SLOVVELLY is my personal handle. My GitHub username is **isazhannnn**.
 
-<img src="assets/stack.svg" width="100%" alt="Languages: Java, Python, JavaScript. Web: HTML, CSS. Data: SQL, SQLite. Tools: Git, GitHub, Docker. Interests: application security, AI security, AI assistants and automation." />
+## Tech stack
 
-Security topics represent my learning focus. Project technologies are drawn from my public repositories and personal background.
+<p><img src="assets/badges/java.svg" height="28" alt="JAVA" /> <img src="assets/badges/python.svg" height="28" alt="PYTHON" /> <img src="assets/badges/javascript.svg" height="28" alt="JAVASCRIPT" /> <img src="assets/badges/html.svg" height="28" alt="HTML" /> <img src="assets/badges/css.svg" height="28" alt="CSS" /> <img src="assets/badges/fastapi.svg" height="28" alt="FASTAPI" /></p>
 
-## Selected projects
+<p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
-[![AI HELPDESK — Text and voice support, in one conversation.](assets/project-ai-helpdesk.svg)](https://github.com/isazhannnn/ai-helpdesk)
+**Learning focus:** `Application Security` · `AI Security` · `Secure Software Development` · `Intelligent Automation`
 
-[![LUNARIS — A lunar science adventure by Parsec Studio.](assets/project-lunaris.svg)](https://github.com/isazhannnn/LUNARIS)
+## Projects on the grid
 
-[![STUDYBOOST BOT — A Python bot for study workflows.](assets/project-studyboost-bot.svg)](https://github.com/isazhannnn/studyboost-bot)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-More work: [JARVIS for fun](https://github.com/isazhannnn/jarvis-for-fun) · [ParsecAI showcase](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK showcase](https://github.com/isazhannnn/faultpeak-showcase).
+### [AI Helpdesk](https://github.com/isazhannnn/ai-helpdesk)
+An AI support assistant with text and voice conversations, built for Russian and Kazakh users.
 
-## Current focus
+`Python` `FastAPI` `AI`
 
-- **AI security** — understanding risks in intelligent applications.
-- **Secure software development** — building safer habits into everyday engineering.
-- **Application security** — studying how web applications fail and how to protect them.
-- **Intelligent automation** — connecting useful tools into practical workflows.
+</td>
+<td width="50%" valign="top">
 
-## GitHub activity
+### [LUNARIS](https://github.com/isazhannnn/LUNARIS)
+A lunar science adventure by Parsec Studio. Explore a damaged outpost through four browser-based missions.
+
+`JavaScript` `HTML` `CSS`
+
+[Play in browser ↗](https://parsec.kz/lunaris/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [JARVIS for fun](https://github.com/isazhannnn/jarvis-for-fun)
+A movie-inspired Windows assistant exploring voice interaction, hand tracking and local AI.
+
+`Python` `Automation` `Local AI`
+
+</td>
+<td width="50%" valign="top">
+
+### [StudyBoost Bot](https://github.com/isazhannnn/studyboost-bot)
+A study bot with quizzes, gamification, PDF generation and SQLite-backed study workflows.
+
+`Python` `SQLite` `Bots`
+
+</td>
+</tr>
+</table>
+
+Also exploring: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK](https://github.com/isazhannnn/faultpeak-showcase). These repositories showcase products whose implementations are maintained privately.
+
+## GitHub telemetry
 
 <!-- analytics:start -->
-![Real GitHub contributions over the last year](assets/activity.svg)
+![GitHub contribution calendar](assets/activity.svg)
 
-Updated **2026-11-26 UTC** from the GitHub API. Public repositories only.
+![Public repository statistics](assets/telemetry.svg)
 
-| Repositories | Stars received | Forks received |
-| :--- | :--- | :--- |
-| 7 public | 6 | 0 |
+![Most used languages by repository bytes](assets/languages.svg)
 
-**Most used languages** · share of bytes across public, owned, non-fork project repositories:
-
-- HTML: **78.8%**
-- JavaScript: **9.4%**
-- Python: **9.1%**
-- CSS: **2.6%**
-- PowerShell: **0.0%**
+Updated **2026-11-27 UTC** directly from GitHub. Public data; language share measures code size, not proficiency.
 
 [Explore repositories](https://github.com/isazhannnn?tab=repositories) · [View activity](https://github.com/isazhannnn?tab=overview)
 
 Language share measures repository code size, not proficiency. GitHub controls contribution visibility and attribution.
 <!-- analytics:end -->
 
-## Connect
+<img src="assets/racing-line.svg" width="100%" alt="" />
 
-[Website — parsec.kz](https://parsec.kz) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/merzhn/) &nbsp; / &nbsp; [Threads](https://www.threads.com/@merzhn)
+<div align="center">
 
-<img src="assets/footer.svg" width="100%" alt="Learn. Build. Secure. Repeat. — parsec.kz" />
+**Keep learning. Keep building. Find the next improvement.**
+
+[parsec.kz](https://parsec.kz) · [Telegram](https://t.me/slovvelly) · [Instagram](https://www.instagram.com/slovvellyy/)
+
+</div>

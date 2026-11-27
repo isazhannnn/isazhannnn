@@ -40,6 +40,20 @@ svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="12
 lines = [f'![Real GitHub contributions over the last year](assets/activity.svg)', '', f'Updated **{stamp} UTC** from the GitHub API. Public repositories only.', '', '| Repositories | Stars received | Forks received |', '| :--- | :--- | :--- |', f'| {len(repos)} public | {sum(r["stargazers_count"] for r in repos)} | {sum(r["forks_count"] for r in repos)} |', '', '**Most used languages** · share of bytes across public, owned, non-fork project repositories:', '']
 for language, size in languages.most_common(5):
     lines.append(f'- {language}: **{size/total:.1%}**')
+stats = [('PUBLIC REPOSITORIES',len(repos)),('STARS RECEIVED',sum(r['stargazers_count'] for r in repos)),('FORKS RECEIVED',sum(r['forks_count'] for r in repos))]
+panels = ''
+for i,(label,value) in enumerate(stats):
+    x=36+i*400
+    panels += f'<text x="{x}" y="42" fill="#91acc5" font-size="13" letter-spacing="2">{label}</text><text x="{x}" y="103" fill="#f4f8ff" font-size="44" font-weight="700">{value}</text>'
+(ROOT/'assets/telemetry.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" role="img"><title>Real public repository statistics</title><rect width="1200" height="140" rx="12" fill="#0b1522"/><path d="M400 25V115M800 25V115" stroke="#253348"/><g font-family="Consolas,monospace">{panels}</g></svg>',encoding='utf-8')
+bars=''
+for i,(language,size) in enumerate(languages.most_common(5)):
+    y=46+i*42
+    percentage=size/total if total else 0
+    label=f'{percentage:.1%}' if percentage >= .001 else '&lt;0.1%'
+    bars+=f'<text x="30" y="{y}" fill="#e9f2ff" font-size="17">{escape(language)}</text><rect x="220" y="{y-14}" width="790" height="16" rx="4" fill="#172638"/><rect x="220" y="{y-14}" width="{max(2,percentage*790):.2f}" height="16" rx="4" fill="{["#77c9ff","#ee3344","#f9c74f","#7986ff","#8ab8ca"][i]}"/><text x="1050" y="{y}" fill="#d4e6f9" font-size="17">{label}</text>'
+(ROOT/'assets/languages.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" role="img"><title>Public repository language share by bytes</title><rect width="1200" height="245" rx="12" fill="#0b1522"/><g font-family="Consolas,monospace">{bars}</g></svg>',encoding='utf-8')
+lines=[f'![GitHub contribution calendar](assets/activity.svg)','',f'![Public repository statistics](assets/telemetry.svg)','',f'![Most used languages by repository bytes](assets/languages.svg)','',f'Updated **{stamp} UTC** directly from GitHub. Public data; language share measures code size, not proficiency.']
 lines.extend(['', '[Explore repositories](https://github.com/isazhannnn?tab=repositories) · [View activity](https://github.com/isazhannnn?tab=overview)', '', 'Language share measures repository code size, not proficiency. GitHub controls contribution visibility and attribution.'])
 readme = ROOT/'README.md'
 text = readme.read_text(encoding='utf-8')
