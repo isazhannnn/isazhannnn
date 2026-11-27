@@ -2,9 +2,9 @@
 
 <img src="assets/meirzhan-isa-f1.jpg" width="100%" alt="Meirzhan Isa — Software Development and Cybersecurity. Formula 1 photographic cover." />
 
-# Meirzhan Isa
+# Hi, I'm Meirzhan Isa 👋
 
-**Software Development · Cybersecurity · Kazakhstan**
+**Software developer & cybersecurity student from Kazakhstan.**
 
 <p><a href="https://parsec.kz"><img src="assets/badges/website.svg" height="30" alt="Website" /></a> <a href="https://t.me/slovvelly"><img src="assets/badges/telegram.svg" height="30" alt="Telegram" /></a> <a href="https://www.instagram.com/slovvellyy/"><img src="assets/badges/instagram.svg" height="30" alt="Instagram" /></a></p>
 
@@ -24,7 +24,7 @@ I enjoy getting into the details: tracing a bug, understanding a system, or turn
 
 <p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
-<img src="assets/garage-redbull.jpg" width="100%" alt="Red Bull Racing Formula 1 car in a blue-hour pit garage." />
+<img src="assets/garage-workshop.jpg" width="100%" alt="A helmeted racing driver working on a laptop beside a Red Bull Formula 1 car in the pit garage." />
 
 ## Selected work
 
