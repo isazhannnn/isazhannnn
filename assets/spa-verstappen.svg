@@ -34,9 +34,9 @@
 <path d="M44 47H106" stroke="#ef4055" stroke-width="4" />
 <text x="44" y="89" fill="#eff6ff" font-size="38" font-weight="700" letter-spacing="3">SPA-FRANCORCHAMPS</text>
 <text x="46" y="120" fill="#9bb4c7" font-size="16" class="mono" letter-spacing="2">BELGIUM / GRAND PRIX CIRCUIT</text>
-<g transform="translate(1085 74)"><rect width="29" height="5" fill="#72c5ff" /><text x="41" y="8" fill="#e0ecf5" font-size="16" class="mono">RED BULL</text><rect y="30" width="29" height="5" fill="#ef4055" /><text x="41" y="38" fill="#e0ecf5" font-size="16" class="mono">RED CAR</text></g>
+<g transform="translate(1085 74)"><rect width="29" height="5" fill="#72c5ff" /><text x="41" y="8" fill="#e0ecf5" font-size="16" class="mono">MAX VERSTAPPEN</text><rect y="30" width="29" height="5" fill="#ef4055" /><text x="41" y="38" fill="#e0ecf5" font-size="16" class="mono">CHARLES LECLERC</text></g>
 <text x="46" y="947" fill="#b3c6d5" font-size="15" class="mono" letter-spacing="2">TOP-DOWN RACE STUDY</text>
 <text x="46" y="975" fill="#7790a2" font-size="13" class="mono">Illustrated animation / circuit layout 2007–2025</text>
 </g>
 <rect x=".5" y=".5" width="1399" height="999" rx="16" fill="none" stroke="#2a4252" />
-<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.80;0.82;0.96;1" dur="32s" repeatCount="indefinite" /><text x="1060" y="950" fill="#7ed0ff" font-size="22" font-weight="700">RED BULL WINS</text></g></svg>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.80;0.82;0.96;1" dur="32s" repeatCount="indefinite" /><text x="1060" y="950" fill="#7ed0ff" font-size="22" font-weight="700">VERSTAPPEN WINS</text></g></svg>

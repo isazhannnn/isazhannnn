@@ -2,7 +2,7 @@
 
 ## Circuit geometry
 
-The centerline in `assets/spa-race.svg` uses the **Spa-Francorchamps 2007–2025** Grand Prix layout from [MisterSix2295/f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg/blob/main/circuits/white/spa-francorchamps-4.svg).
+The centerline in `assets/spa-verstappen.svg` uses the **Spa-Francorchamps 2007–2025** Grand Prix layout from [MisterSix2295/f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg/blob/main/circuits/white/spa-francorchamps-4.svg).
 
 Copyright (c) 2024–2025 ROY Jules. Distributed under the MIT License; the full notice is included in [SPA-LAYOUT-LICENSE.txt](assets/SPA-LAYOUT-LICENSE.txt).
 

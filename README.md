@@ -24,7 +24,7 @@ I enjoy getting into the details: tracing a bug, understanding a system, or turn
 
 <p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
-<img src="assets/garage-workshop.jpg" width="100%" alt="A helmeted racing driver working on a laptop beside a Red Bull Formula 1 car in the pit garage." />
+<img src="assets/garage-connect.jpg" width="100%" alt="A racing driver working on a laptop beside Red Bull. Telegram: @slovvelly. Instagram: @slovvellyy. Website: parsec.kz." />
 
 ## Selected work
 
@@ -36,7 +36,7 @@ More projects: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK]
 
 ## On track
 
-<img src="assets/spa-race.svg" width="100%" alt="Overhead view of the real Spa-Francorchamps layout with two detailed racing cars competing around the circuit." />
+<img src="assets/spa-verstappen.svg" width="100%" alt="Overhead view of the real Spa-Francorchamps layout with two detailed racing cars competing around the circuit." />
 
 <sub>Spa-Francorchamps · [Circuit credits](MEDIA-CREDITS.md)</sub>
 
