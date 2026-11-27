@@ -20,9 +20,9 @@ Security topics represent my learning focus. Project technologies are drawn from
 
 [![STUDYBOOST BOT — A Python bot for study workflows.](assets/project-studyboost-bot.svg)](https://github.com/isazhannnn/studyboost-bot)
 
-## Current focus
-
 More work: [JARVIS for fun](https://github.com/isazhannnn/jarvis-for-fun) · [ParsecAI showcase](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK showcase](https://github.com/isazhannnn/faultpeak-showcase).
+
+## Current focus
 
 - **AI security** — understanding risks in intelligent applications.
 - **Secure software development** — building safer habits into everyday engineering.
