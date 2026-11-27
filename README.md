@@ -36,7 +36,7 @@ More projects: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK]
 
 ## On track
 
-<img src="assets/spa-verstappen.svg" width="100%" alt="Overhead view of the real Spa-Francorchamps layout with two detailed racing cars competing around the circuit." />
+<img src="assets/spa-duel.svg" width="100%" alt="Overhead view of the real Spa-Francorchamps layout with two detailed racing cars competing around the circuit." />
 
 <sub>Spa-Francorchamps · [Circuit credits](MEDIA-CREDITS.md)</sub>
 
