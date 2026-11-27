@@ -1,16 +1,13 @@
-# Media credits
+# Circuit and artwork credits
 
-## Real Formula 1 footage
+## Circuit geometry
 
-`assets/istanbul-racing.gif` is an excerpt from **Formula 1 Turkish GP 2021.ogg** by **SAİT71**.
+The centerline in `assets/spa-race.svg` uses the **Spa-Francorchamps 2007–2025** Grand Prix layout from [MisterSix2295/f1-circuits-svg](https://github.com/MisterSix2295/f1-circuits-svg/blob/main/circuits/white/spa-francorchamps-4.svg).
 
-- Source: https://commons.wikimedia.org/wiki/File:Formula_1_Turkish_GP_2021.ogg
-- License: Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/
-- Changes: excerpt from seconds 55–61, sound removed, resized to 720 × 404, frame rate reduced, converted into a looping GIF.
-- The adapted GIF is also distributed under **CC BY-SA 4.0**. No endorsement by the original author is implied.
+Copyright (c) 2024–2025 ROY Jules. Distributed under the MIT License; the full notice is included in [SPA-LAYOUT-LICENSE.txt](assets/SPA-LAYOUT-LICENSE.txt).
 
-## Personal cover
+Changes: adapted the centerline into an illustrated overhead circuit with road surface, curbs and animated cars. The landscape and cars are illustrative assets, not satellite imagery or live race telemetry.
 
-The cover was created with OpenAI's built-in image generation tool using a user-provided racing photograph as an edit reference. The final prompt preserved the driver and photographic scene while changing the main title to **MEIRZHAN ISA** and the subtitle to **SOFTWARE DEVELOPMENT / CYBERSECURITY**.
+## Personal artwork
 
-Generated source: 2172 × 724. Delivery export: 3840 × 1280 JPEG; this is a resized export, not native 4K photographic detail.
+The personal cover, garage scene, terrain and racing-car artwork were created for this profile. The cover follows the racing photograph supplied by the profile owner. Cars use an overhead orientation for animation; the animated route follows the circuit centerline.

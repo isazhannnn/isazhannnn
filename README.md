@@ -24,6 +24,8 @@ I enjoy getting into the details: tracing a bug, understanding a system, or turn
 
 <p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
+<img src="assets/garage-photograph.jpg" width="100%" alt="Formula 1 garage at blue hour, matching the personal cover." />
+
 ## Selected work
 
 <p><a href="https://github.com/isazhannnn/jarvis-for-fun"><img src="assets/garage-jarvis.svg" width="49%" alt="JARVIS for fun — Python desktop assistant with voice, hand tracking and local AI." /></a> <a href="https://github.com/isazhannnn/ai-helpdesk"><img src="assets/garage-helpdesk.svg" width="49%" alt="AI Helpdesk — text and voice support platform using Python and FastAPI." /></a></p>
@@ -32,9 +34,11 @@ I enjoy getting into the details: tracing a bug, understanding a system, or turn
 
 More projects: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK](https://github.com/isazhannnn/faultpeak-showcase) · [All repositories ↗](https://github.com/isazhannnn?tab=repositories)
 
-<img src="assets/istanbul-racing.gif" width="100%" alt="Real Formula 1 cars on the wet Istanbul Park circuit, from footage by SAİT71." />
+## On track
 
-<sub>Istanbul Park · [Footage credits & license](MEDIA-CREDITS.md)</sub>
+<img src="assets/spa-race.svg" width="100%" alt="Overhead view of the real Spa-Francorchamps layout with two detailed racing cars competing around the circuit." />
+
+<sub>Spa-Francorchamps · [Circuit credits](MEDIA-CREDITS.md)</sub>
 
 <div align="center">
 
