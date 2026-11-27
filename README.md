@@ -4,9 +4,7 @@
 
 # Hey, I'm Meirzhan — SLOVVELLY
 
-**Cybersecurity student · Software developer · Kazakhstan**
-
-Building useful software. Learning to make it secure.
+**Software Development · Cybersecurity · Kazakhstan**
 
 <p><a href="https://parsec.kz"><img src="assets/badges/website.svg" height="30" alt="Website" /></a> <a href="https://t.me/slovvelly"><img src="assets/badges/telegram.svg" height="30" alt="Telegram" /></a> <a href="https://www.instagram.com/slovvellyy/"><img src="assets/badges/instagram.svg" height="30" alt="Instagram" /></a></p>
 
@@ -16,13 +14,9 @@ Building useful software. Learning to make it secure.
 
 ## About me
 
-I'm a university student from Kazakhstan studying cybersecurity and building software through hands-on projects. My work spans AI assistants, web applications and automation — from voice support tools to a lunar browser game.
+I'm Meirzhan, a software developer and cybersecurity student from Kazakhstan. I work with Java, Python and JavaScript across application development, backend systems and automation.
 
-- **Building:** useful applications with Python, Java and JavaScript.
-- **Exploring:** application security, AI security and secure development.
-- **Outside the editor:** Formula 1.
-
-> SLOVVELLY is my personal handle. My GitHub username is **isazhannnn**.
+I like taking a problem apart, understanding how the system works, and finding a solution that holds up in practice. I value reliable software, clear thinking and attention to detail. Outside of tech, I follow Formula 1 — the precision and competitive mindset are part of the appeal.
 
 ## Tech stack
 
@@ -30,9 +24,7 @@ I'm a university student from Kazakhstan studying cybersecurity and building sof
 
 <p><img src="assets/badges/sql.svg" height="28" alt="SQL" /> <img src="assets/badges/sqlite.svg" height="28" alt="SQLITE" /> <img src="assets/badges/git.svg" height="28" alt="GIT" /> <img src="assets/badges/github.svg" height="28" alt="GITHUB" /> <img src="assets/badges/docker.svg" height="28" alt="DOCKER" /></p>
 
-**Learning focus:** `Application Security` · `AI Security` · `Secure Software Development` · `Intelligent Automation`
-
-## Projects on the grid
+## Selected projects
 
 <table>
 <tr>
@@ -75,29 +67,11 @@ A study bot with quizzes, gamification, PDF generation and SQLite-backed study w
 </tr>
 </table>
 
-Also exploring: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK](https://github.com/isazhannnn/faultpeak-showcase). These repositories showcase products whose implementations are maintained privately.
-
-## GitHub telemetry
-
-<!-- analytics:start -->
-![GitHub contribution calendar](assets/activity.svg)
-
-![Public repository statistics](assets/telemetry.svg)
-
-![Most used languages by repository bytes](assets/languages.svg)
-
-Updated **2026-11-27 UTC** directly from GitHub. Public data; language share measures code size, not proficiency.
-
-[Explore repositories](https://github.com/isazhannnn?tab=repositories) · [View activity](https://github.com/isazhannnn?tab=overview)
-
-Language share measures repository code size, not proficiency. GitHub controls contribution visibility and attribution.
-<!-- analytics:end -->
+More projects: [ParsecAI](https://github.com/isazhannnn/ParsecAI) · [FAULTPEAK](https://github.com/isazhannnn/faultpeak-showcase) · [All repositories ↗](https://github.com/isazhannnn?tab=repositories)
 
 <img src="assets/racing-line.svg" width="100%" alt="" />
 
 <div align="center">
-
-**Keep learning. Keep building. Find the next improvement.**
 
 [parsec.kz](https://parsec.kz) · [Telegram](https://t.me/slovvelly) · [Instagram](https://www.instagram.com/slovvellyy/)
 
